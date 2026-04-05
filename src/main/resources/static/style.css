@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f3ff;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main-title {
+    margin-top: 40px;
+    margin-bottom: 10px;
+    font-size: 36px;
+    color: #7c3aed;
+    text-align: center;
+}
+/* Main card */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+    margin-top: 20px;   /* spacing from title */
+    margin-bottom: 40px;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #7c3aed;
+}
+
+/* Questions */
+#quiz h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Options */
+label {
+    display: block;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+label:hover {
+    background-color: #ede9fe;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #a78bfa;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #7c3aed;
+}
+
+/* Score */
+#score {
+    text-align: center;
+    margin-top: 20px;
+    color: #4c1d95;
+}
+.page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
